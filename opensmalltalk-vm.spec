@@ -14,7 +14,6 @@ Source1:	sqSCCSVersion.h
 Source2:	plugins.ext
 ExclusiveArch:	x86_64 znver1 aarch64
 BuildRequires:	make
-BuildRequires:	clang
 BuildRequires:	gcc
 BuildRequires:	gcc-c++
 BuildRequires:	pkgconfig(alsa)
